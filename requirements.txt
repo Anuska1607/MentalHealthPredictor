@@ -1,0 +1,15 @@
+# Core ML & Data
+pandas
+numpy
+scikit-learn
+joblib
+openpyxl   # for reading Excel datasets
+
+# Visualization
+matplotlib
+plotly
+
+# Web App Framework
+streamlit
+altair
+watchdog
